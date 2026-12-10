@@ -67,9 +67,9 @@
 
 {#each fields as field (field.key)}
     <div class="flex flex-col gap-2">
-        <label for={`custom-${field.key}`} class="text-sm font-medium text-fg"
-            >{field.label}</label
-        >
+        <label for={`custom-${field.key}`} class="text-sm font-medium text-fg">
+            {field.label}
+        </label>
         <input
             id={`custom-${field.key}`}
             type="text"
@@ -92,9 +92,9 @@
 
 {#each toggles as toggle (toggle.key)}
     <div class="flex items-center justify-between">
-        <label for={`custom-${toggle.key}`} class="text-sm font-medium text-fg"
-            >{toggle.label}</label
-        >
+        <label for={`custom-${toggle.key}`} class="text-sm font-medium text-fg">
+            {toggle.label}
+        </label>
         <ToggleSwitch
             id={`custom-${toggle.key}`}
             checked={config[toggle.key] === true}

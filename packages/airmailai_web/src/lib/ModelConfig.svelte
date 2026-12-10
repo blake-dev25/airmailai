@@ -408,9 +408,9 @@
             {#if currentModel.params.temperatureMax !== undefined}
                 <div class={fieldClass}>
                     <div class={labelRowClass}>
-                        <label for="temperature" class={labelClass}
-                            >Temperature</label
-                        >
+                        <label for="temperature" class={labelClass}>
+                            Temperature
+                        </label>
                         <span
                             class={valueBadgeClass}
                             role="spinbutton"
@@ -424,8 +424,9 @@
                             onfocus={onBadgeFocus}
                             onblur={onBadgeBlur}
                             onkeydown={onBadgeKeydown}
-                            >{settingsStore.temperature.toFixed(2)}</span
                         >
+                            {settingsStore.temperature.toFixed(2)}
+                        </span>
                     </div>
                     <input
                         id="temperature"
@@ -446,11 +447,12 @@
             {#if thinkingConfig}
                 <div class={fieldClass}>
                     <div class={labelRowClass}>
-                        <label for="thinking" class={labelClass}>Thinking</label
-                        >
-                        <span class={valueBadgeClass}
-                            >{levelLabel(settingsStore.thinkingLevel)}</span
-                        >
+                        <label for="thinking" class={labelClass}>
+                            Thinking
+                        </label>
+                        <span class={valueBadgeClass}>
+                            {levelLabel(settingsStore.thinkingLevel)}
+                        </span>
                     </div>
                     <input
                         id="thinking"
@@ -469,13 +471,13 @@
                     />
                     <div class={rangeHintsClass}>
                         <span>{levelLabel(thinkingConfig.levels[0])}</span>
-                        <span
-                            >{levelLabel(
+                        <span>
+                            {levelLabel(
                                 thinkingConfig.levels[
                                     thinkingConfig.levels.length - 1
                                 ]
-                            )}</span
-                        >
+                            )}
+                        </span>
                     </div>
                 </div>
             {/if}
@@ -484,9 +486,9 @@
                 {@const locked = thinkingConfig.adaptive === 'required'}
                 <div class={fieldClass}>
                     <div class={labelRowClass}>
-                        <label for="adaptive-thinking" class={labelClass}
-                            >Adaptive Thinking</label
-                        >
+                        <label for="adaptive-thinking" class={labelClass}>
+                            Adaptive Thinking
+                        </label>
                         <ToggleSwitch
                             id="adaptive-thinking"
                             checked={settingsStore.adaptiveThinking}
@@ -506,9 +508,9 @@
 
             <div class={fieldClass}>
                 <div class={labelRowClass}>
-                    <label for="max-tokens" class={labelClass}
-                        >Max Output Tokens</label
-                    >
+                    <label for="max-tokens" class={labelClass}>
+                        Max Output Tokens
+                    </label>
                     <span
                         class={valueBadgeClass}
                         role="spinbutton"
@@ -522,8 +524,9 @@
                         onfocus={onMaxTokensBadgeFocus}
                         onblur={onMaxTokensBadgeBlur}
                         onkeydown={onMaxTokensBadgeKeydown}
-                        >{settingsStore.maxTokens}</span
                     >
+                        {settingsStore.maxTokens}
+                    </span>
                 </div>
                 <input
                     id="max-tokens"
@@ -542,11 +545,9 @@
                 />
                 <div class={rangeHintsClass}>
                     <span>1</span>
-                    <span
-                        >{abbreviateTokens(
-                            currentModel.params.maxOutputTokens
-                        )}</span
-                    >
+                    <span>
+                        {abbreviateTokens(currentModel.params.maxOutputTokens)}
+                    </span>
                 </div>
             </div>
 
@@ -554,9 +555,9 @@
                 <div class={fieldClass}>
                     <div class={labelRowClass}>
                         <div class="flex items-center gap-1.25">
-                            <label for="web-linked" class={labelClass}
-                                >Web (search + fetch)</label
-                            >
+                            <label for="web-linked" class={labelClass}>
+                                Web (search + fetch)
+                            </label>
                             <span
                                 class="info-icon relative flex items-center text-fg-muted opacity-60 cursor-default hover:opacity-100"
                                 aria-label="Why search and fetch are linked"
@@ -564,10 +565,11 @@
                                 <Icon name="info" />
                                 <span
                                     class="info-tooltip hidden absolute bottom-[calc(100%+6px)] left-1/2 -translate-x-1/2 w-55 px-2.5 py-2 bg-surface-raised border border-border rounded-[7px] text-xs leading-normal text-fg font-normal shadow-[0_4px_16px_oklch(0%_0_0/15%)] pointer-events-none z-10"
-                                    >OpenAI combines web search and web fetch
-                                    into one tool, so enabling either enables
-                                    both.</span
                                 >
+                                    OpenAI combines web search and web fetch
+                                    into one tool, so enabling either enables
+                                    both.
+                                </span>
                             </span>
                         </div>
                         <ToggleSwitch
@@ -584,9 +586,9 @@
                 <div class={fieldClass}>
                     <div class={labelRowClass}>
                         <div class="flex items-center gap-1.25">
-                            <label for="web-search" class={labelClass}
-                                >Web Search</label
-                            >
+                            <label for="web-search" class={labelClass}>
+                                Web Search
+                            </label>
                             {#if settingsStore.providerId === 'google'}
                                 <span
                                     class="info-icon relative flex items-center text-fg-muted opacity-60 cursor-default hover:opacity-100"
@@ -595,9 +597,10 @@
                                     <Icon name="info" />
                                     <span
                                         class="info-tooltip hidden absolute bottom-[calc(100%+6px)] left-1/2 -translate-x-1/2 w-55 px-2.5 py-2 bg-surface-raised border border-border rounded-[7px] text-xs leading-normal text-fg font-normal shadow-[0_4px_16px_oklch(0%_0_0/15%)] pointer-events-none z-10"
-                                        >Google requires Search Suggestions to
-                                        be included when using Web Search.</span
                                     >
+                                        Google requires Search Suggestions to be
+                                        included when using Web Search.
+                                    </span>
                                 </span>
                             {:else if settingsStore.providerId === 'anthropic'}
                                 <span
@@ -610,15 +613,17 @@
                                     >
                                         <span
                                             class="block w-55 px-2.5 py-2 bg-surface-raised border border-border rounded-[7px] text-xs leading-normal text-fg font-normal shadow-[0_4px_16px_oklch(0%_0_0/15%)]"
-                                            >Anthropic requires web search to be
+                                        >
+                                            Anthropic requires web search to be
                                             turned on in <a
                                                 href="https://platform.claude.com/settings/privacy"
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 class="text-accent-fg hover:underline"
-                                                >org settings</a
-                                            >.</span
-                                        >
+                                            >
+                                                org settings
+                                            </a>.
+                                        </span>
                                     </span>
                                 </span>
                             {/if}
@@ -638,9 +643,9 @@
             {#if showWebFetch}
                 <div class={fieldClass}>
                     <div class={labelRowClass}>
-                        <label for="web-fetch" class={labelClass}
-                            >Web Fetch</label
-                        >
+                        <label for="web-fetch" class={labelClass}>
+                            Web Fetch
+                        </label>
                         <ToggleSwitch
                             id="web-fetch"
                             checked={settingsStore.webFetch}
@@ -656,9 +661,9 @@
             {#if showCodeExec}
                 <div class={fieldClass}>
                     <div class={labelRowClass}>
-                        <label for="code-execution" class={labelClass}
-                            >Code Execution</label
-                        >
+                        <label for="code-execution" class={labelClass}>
+                            Code Execution
+                        </label>
                         <ToggleSwitch
                             id="code-execution"
                             checked={settingsStore.codeExecution}
@@ -736,8 +741,10 @@
                 href="https://x.com/blake__dev"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="text-inherit no-underline hover:underline">@blake__dev</a
-            > + AI
+                class="text-inherit no-underline hover:underline"
+            >
+                @blake__dev
+            </a> + AI
         </div>
     {/if}
 

@@ -1,3 +1,6 @@
+**26.12.10.1** - Website
+- Updated models
+
 **26.11.17.1** - Website + Extension
 - Improved Web Search/Fetch display, added files/container support for OpenRouter, model updates, bugfixes
 

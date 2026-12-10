@@ -136,9 +136,9 @@
 
 <div class={[settingRowClass, settingRowInlineClass]}>
     <div class="flex items-center gap-1.25">
-        <label for="smooth-text-mode" class={settingLabelClass}
-            >Smooth Text Rendering</label
-        >
+        <label for="smooth-text-mode" class={settingLabelClass}>
+            Smooth Text Rendering
+        </label>
         <InfoTip label="About smooth text rendering" text={SMOOTH_TEXT_INFO} />
     </div>
     <Dropdown
@@ -165,8 +165,9 @@
     />
 </div>
 <div class={[settingRowClass, settingRowInlineClass]}>
-    <label for="show-legacy" class={settingLabelClass}>Show Legacy Models</label
-    >
+    <label for="show-legacy" class={settingLabelClass}>
+        Show Legacy Models
+    </label>
     <ToggleSwitch
         id="show-legacy"
         checked={showLegacy}
@@ -187,16 +188,17 @@
     />
 </div>
 <div class={[settingRowClass, settingRowInlineClass]}>
-    <label for="tag-openrouter" class={settingLabelClass}
-        >Tag OpenRouter requests with 'AirmailAI' for <a
+    <label for="tag-openrouter" class={settingLabelClass}>
+        Tag OpenRouter requests with 'AirmailAI' for <a
             href="https://openrouter.ai/apps?url=https%3A%2F%2Fairmailai.net%2F"
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center gap-0.5 text-accent-fg no-underline hover:underline"
             onclick={(e) => e.stopPropagation()}
-            >app tracking<Icon name="external-link" /></a
-        ></label
-    >
+        >
+            app tracking<Icon name="external-link" />
+        </a>
+    </label>
     <ToggleSwitch
         id="tag-openrouter"
         checked={settingsStore.tagOpenRouterRequests}
@@ -211,9 +213,9 @@
         class={[settingRowClass, settingRowInlineClass, demo && 'opacity-40']}
         inert={demo}
     >
-        <label for="refresh-openrouter-models" class={settingLabelClass}
-            >Refresh OpenRouter Model List</label
-        >
+        <label for="refresh-openrouter-models" class={settingLabelClass}>
+            Refresh OpenRouter Model List
+        </label>
         <div class="flex items-center gap-2">
             {#if openRouterRefresh.kind === 'refreshing'}
                 <Icon name="spinner" class="text-fg-muted" />
@@ -247,9 +249,9 @@
 </div>
 <div class={[settingRowClass, settingRowInlineClass]}>
     <div class="flex items-center gap-1.25">
-        <label for="openrouter-pdf-engine" class={settingLabelClass}
-            >OpenRouter PDF Processing</label
-        >
+        <label for="openrouter-pdf-engine" class={settingLabelClass}>
+            OpenRouter PDF Processing
+        </label>
         <InfoTip
             label="About OpenRouter PDF processing"
             text={OPENROUTER_PDF_INFO}
@@ -275,9 +277,9 @@
 </div>
 <div class={[settingRowClass, settingRowInlineClass]}>
     <div class="flex items-center gap-1.25">
-        <label for="custom-model-configuration" class={settingLabelClass}
-            >Custom Model Configuration</label
-        >
+        <label for="custom-model-configuration" class={settingLabelClass}>
+            Custom Model Configuration
+        </label>
         <InfoTip
             label="About custom model configuration"
             text="Enter a model ID and parameters manually. Blank fields are omitted from requests."
@@ -297,21 +299,24 @@
         target="_blank"
         rel="noopener noreferrer"
         class="inline-flex items-center gap-0.5 text-accent-fg no-underline hover:underline"
-        >open source software<Icon name="external-link" /></a
-    >.
+    >
+        open source software<Icon name="external-link" />
+    </a>.
     <a
         href="/legal/terms.md"
         target="_blank"
         rel="noopener noreferrer"
         class="inline-flex items-center gap-0.5 text-accent-fg no-underline hover:underline"
-        >Terms of Service</a
     >
+        Terms of Service
+    </a>
     /
     <a
         href="/legal/privacy.md"
         target="_blank"
         rel="noopener noreferrer"
         class="inline-flex items-center gap-0.5 text-accent-fg no-underline hover:underline"
-        >Privacy Policy</a
     >
+        Privacy Policy
+    </a>
 </p>

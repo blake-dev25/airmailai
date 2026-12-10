@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-17T19:51:05.800Z",
+    "generatedAt": "2026-12-10T17:59:51.662Z",
     "providers": {
         "anthropic": [
             {
@@ -361,30 +361,6 @@
                             "high"
                         ],
                         "defaultLevel": "high"
-                    }
-                },
-                "tools": {
-                    "webSearch": "web_search_20250305",
-                    "webFetch": "web_fetch_20250910",
-                    "codeExecution": "code_execution_20260521"
-                }
-            },
-            {
-                "id": "claude-sonnet-4-5-20250929",
-                "name": "Claude Sonnet 4.5",
-                "params": {
-                    "contextWindow": 200000,
-                    "maxOutputTokens": 64000,
-                    "defaultMaxTokens": 8192,
-                    "knowledgeCutoff": "Jan 2025",
-                    "thinking": {
-                        "levels": [
-                            "none",
-                            "low",
-                            "medium",
-                            "high"
-                        ],
-                        "defaultLevel": "none"
                     }
                 },
                 "tools": {
@@ -997,6 +973,24 @@
                     "maxOutputTokens": 65536,
                     "defaultMaxTokens": 8192,
                     "knowledgeCutoff": "Mar 2026",
+                    "thinking": {
+                        "levels": [
+                            "low",
+                            "medium",
+                            "high",
+                            "xhigh"
+                        ],
+                        "defaultLevel": "high"
+                    }
+                }
+            },
+            {
+                "id": "gemini-4-neon",
+                "name": "Gemini 4 Neon",
+                "params": {
+                    "contextWindow": 1048576,
+                    "maxOutputTokens": 65536,
+                    "defaultMaxTokens": 8192,
                     "thinking": {
                         "levels": [
                             "low",

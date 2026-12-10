@@ -4,10 +4,10 @@
 
 <svg viewBox="0 0 124 124" width={size} height={size} aria-hidden="true">
     <title>AirmailAI</title>
-    <desc
-        >AirmailAI postmark logo. Lettering traced from Lora SemiBold, (c) The
-        Lora Project Authors, licensed under the SIL Open Font License 1.1.</desc
-    >
+    <desc>
+        AirmailAI postmark logo. Lettering traced from Lora SemiBold, (c) The
+        Lora Project Authors, licensed under the SIL Open Font License 1.1.
+    </desc>
     <g transform="translate(-97.5 0) rotate(-22.5 170 62)">
         <circle
             cx="170"

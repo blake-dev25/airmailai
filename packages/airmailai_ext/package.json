@@ -9,15 +9,15 @@
         "zip": "WXT_ALLOW_LOCALHOST=false AIRMAILAI_LOG_LEVEL=errors wxt zip"
     },
     "dependencies": {
-        "@anthropic-ai/sdk": "^1.9.0",
+        "@anthropic-ai/sdk": "^1.19.0",
         "@airmailai/shared": "workspace:*",
-        "@google/genai": "^3.4.0",
-        "@noble/hashes": "^2.4.0",
-        "@openrouter/sdk": "^1.5.108",
-        "openai": "^7.57.0"
+        "@google/genai": "^3.9.0",
+        "@noble/hashes": "^2.5.0",
+        "@openrouter/sdk": "^1.5.205",
+        "openai": "^7.72.0"
     },
     "devDependencies": {
-        "@types/chrome": "^0.3.7",
+        "@types/chrome": "^0.3.10",
         "typescript": "~6.0.3",
         "wxt": "^0.21.5"
     }

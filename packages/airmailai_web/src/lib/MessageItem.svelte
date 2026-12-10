@@ -305,9 +305,9 @@
         title={unavailableText}
     >
         <Icon name="file" />
-        <span class="overflow-hidden text-ellipsis whitespace-nowrap max-w-45"
-            >{c.filename}</span
-        >
+        <span class="overflow-hidden text-ellipsis whitespace-nowrap max-w-45">
+            {c.filename}
+        </span>
         {#if c.sizeBytes > 0}
             <span class="opacity-50">{formatFileSize(c.sizeBytes)}</span>
         {/if}
@@ -362,8 +362,9 @@
                         class={count.kind === 'error'
                             ? 'text-accent-fg'
                             : webExpandoDimClass}
-                        >{count.text}{i < counts.length - 1 ? ',' : ''}</span
                     >
+                        {count.text}{i < counts.length - 1 ? ',' : ''}
+                    </span>
                 {/each}
             </span>
             <span class="flex items-center {webExpandoDimClass}">
@@ -387,20 +388,22 @@
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 class="text-accent-fg hover:underline"
-                                >{call.target}</a
                             >
+                                {call.target}
+                            </a>
                         {:else}
-                            <span class="opacity-80"
-                                >{call.target ?? untargetedLabel}</span
-                            >
+                            <span class="opacity-80">
+                                {call.target ?? untargetedLabel}
+                            </span>
                         {/if}
                         <span class="opacity-50">:</span>
                         <span
                             class={call.status.kind === 'error'
                                 ? 'text-accent-fg'
                                 : 'opacity-60'}
-                            >{webCallStatusText(call.status)}</span
                         >
+                            {webCallStatusText(call.status)}
+                        </span>
                     </li>
                 {/each}
             </ul>
@@ -477,21 +480,27 @@
                 <button
                     type="button"
                     class="{editBtnBase} bg-accent-3-bg text-on-accent-3-bg hover:bg-accent-3-bg-hover hover:text-on-accent-3-bg-hover"
-                    onclick={onsaveedit}>Save</button
+                    onclick={onsaveedit}
                 >
+                    Save
+                </button>
                 {#if isUser}
                     <button
                         type="button"
                         class="{editBtnBase} bg-surface-sunken text-fg border! border-border! enabled:hover:bg-border disabled:opacity-[0.35] disabled:cursor-not-allowed"
                         onclick={onsaveresend}
-                        disabled={isStreaming}>Save &amp; resend</button
+                        disabled={isStreaming}
                     >
+                        Save &amp; resend
+                    </button>
                 {/if}
                 <button
                     type="button"
                     class="{editBtnBase} bg-surface-sunken text-fg border! border-border! hover:bg-border"
-                    onclick={oncanceledit}>Cancel</button
+                    onclick={oncanceledit}
                 >
+                    Cancel
+                </button>
             </div>
         {:else if displayContent || hasExtras}
             {#if isUser}
@@ -652,14 +661,15 @@
                                                     target="_blank"
                                                     rel="noopener noreferrer"
                                                     class="text-accent-fg hover:underline wrap-break-word"
-                                                    >{source.title?.trim() ||
-                                                        source.url}</a
                                                 >
+                                                    {source.title?.trim() ||
+                                                        source.url}
+                                                </a>
                                             {:else}
-                                                <span class="wrap-break-word"
-                                                    >{source.title?.trim() ||
-                                                        source.url}</span
-                                                >
+                                                <span class="wrap-break-word">
+                                                    {source.title?.trim() ||
+                                                        source.url}
+                                                </span>
                                             {/if}
                                         </li>
                                     {/each}

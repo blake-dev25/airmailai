@@ -115,20 +115,24 @@
             <tr>
                 <th
                     class="text-left font-medium text-fg px-3 pb-2.5 border-b border-border"
-                    >Provider</th
                 >
+                    Provider
+                </th>
                 <th
                     class="text-center font-medium text-fg px-3 pb-2.5 border-b border-border"
-                    >Saved</th
                 >
+                    Saved
+                </th>
                 <th
                     class="text-left font-medium text-fg px-3 pb-2.5 border-b border-border w-full"
-                    >API Key</th
                 >
+                    API Key
+                </th>
                 <th
                     class="text-left font-medium text-fg px-3 pb-2.5 border-b border-border whitespace-nowrap"
-                    >Options</th
                 >
+                    Options
+                </th>
             </tr>
         </thead>
         <tbody>
@@ -141,8 +145,10 @@
                             tdBase,
                             'font-medium whitespace-nowrap',
                             !isLast && 'border-b border-border',
-                        ]}>{provider.name}</td
+                        ]}
                     >
+                        {provider.name}
+                    </td>
                     <td
                         class={[
                             tdBase,

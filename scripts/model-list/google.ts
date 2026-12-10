@@ -427,6 +427,7 @@ export interface GooglePipelineResult {
     missingCutoff: string[];
     grandfathered: string[];
     unparseableDocs: string[];
+    probeRejected: string[];
     thinkingDocsProblem: string | null;
 }
 
@@ -599,6 +600,7 @@ export async function pipelineGoogle(
     }
 
     const grandfathered: string[] = [];
+    const probeRejected: string[] = [];
     const models: DerivedModel[] = [];
     for (const model of docSurvivors) {
         const id = model.id;
@@ -609,10 +611,9 @@ export async function pipelineGoogle(
             continue;
         }
         if (probe.status === 'unsupported') {
-            skipped.push({
-                id,
-                reason: `probe ${probe.code}: ${probe.message}`,
-            });
+            const reason = `probe ${probe.code}: ${probe.message}`;
+            skipped.push({ id, reason });
+            probeRejected.push(`${id} - ${reason}`);
             continue;
         }
         if (probe.status === 'grandfathered') grandfathered.push(id);
@@ -636,6 +637,7 @@ export async function pipelineGoogle(
         missingCutoff,
         grandfathered,
         unparseableDocs,
+        probeRejected,
         thinkingDocsProblem: thinkingTable.problem,
     };
 }
@@ -662,6 +664,10 @@ export function googleWarnings(r: GooglePipelineResult): string[] {
         ...idListWarning(
             `${r.unparseableDocs.length} model(s) skipped - docs page has no Inputs/Output rows, page layout may have changed:`,
             r.unparseableDocs
+        ),
+        ...idListWarning(
+            `${r.probeRejected.length} model(s) skipped - probe request rejected, the extension's request shape would fail too:`,
+            r.probeRejected
         ),
         ...(r.thinkingDocsProblem === null ? [] : [r.thinkingDocsProblem]),
         ...idListWarning(

@@ -408,9 +408,9 @@
             class="absolute inset-2 z-20 flex items-center justify-center rounded-xl border-2 border-dashed border-accent-fg bg-canvas/85 pointer-events-none"
             aria-hidden="true"
         >
-            <span class="text-sm font-medium text-accent-fg"
-                >Drop files to attach</span
-            >
+            <span class="text-sm font-medium text-accent-fg">
+                Drop files to attach
+            </span>
         </div>
     {/if}
     <SystemPromptBar />

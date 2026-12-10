@@ -25,21 +25,25 @@
             target="_blank"
             rel="noopener"
             class="inline-flex items-center gap-0.5 text-accent-fg no-underline hover:underline"
-            >Terms of Service<Icon name="external-link" /></a
         >
+            Terms of Service<Icon name="external-link" />
+        </a>
         and acknowledge our
         <a
             href="/legal/privacy.md"
             target="_blank"
             rel="noopener"
             class="inline-flex items-center gap-0.5 text-accent-fg no-underline hover:underline"
-            >Privacy Policy<Icon name="external-link" /></a
-        >.
+        >
+            Privacy Policy<Icon name="external-link" />
+        </a>.
     </p>
 
     <button
         type="button"
         class="mt-2 cursor-pointer rounded-md border-0 bg-accent-bg px-6 py-2 text-sm font-medium text-on-accent-bg transition-colors hover:bg-accent-bg-hover hover:text-on-accent-bg-hover"
-        onclick={onagree}>Agree &amp; continue</button
+        onclick={onagree}
     >
+        Agree &amp; continue
+    </button>
 </div>

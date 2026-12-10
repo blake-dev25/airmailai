@@ -304,8 +304,10 @@
 >
     <span
         class="min-w-0 whitespace-normal leading-snug"
-        style:font-family={currentOption?.fontFamily}>{currentLabel}</span
+        style:font-family={currentOption?.fontFamily}
     >
+        {currentLabel}
+    </span>
     <Icon name="chevron-down" size={12} class="shrink-0" />
 </button>
 
@@ -391,8 +393,9 @@
                             <span
                                 class="min-w-0 whitespace-normal"
                                 style:font-family={row.option.fontFamily}
-                                >{row.option.name}</span
                             >
+                                {row.option.name}
+                            </span>
                             <span class="w-3.5 shrink-0 text-accent-3-fg">
                                 {#if row.option.id === value}<Icon
                                         name="check"

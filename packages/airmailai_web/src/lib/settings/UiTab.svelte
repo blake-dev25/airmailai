@@ -72,9 +72,9 @@
     </div>
 </div>
 <div class={[settingRowClass, settingRowInlineClass]}>
-    <label for="submit-keystroke" class={settingLabelClass}
-        >Submit Keystroke</label
-    >
+    <label for="submit-keystroke" class={settingLabelClass}>
+        Submit Keystroke
+    </label>
     <Dropdown
         id="submit-keystroke"
         bind:value={settingsStore.submitKeystroke}
@@ -85,9 +85,9 @@
     />
 </div>
 <div class={[settingRowClass, settingRowInlineClass]}>
-    <label for="autoscroll-mode" class={settingLabelClass}
-        >Autoscroll Mode</label
-    >
+    <label for="autoscroll-mode" class={settingLabelClass}>
+        Autoscroll Mode
+    </label>
     <Dropdown
         id="autoscroll-mode"
         bind:value={settingsStore.autoscrollMode}

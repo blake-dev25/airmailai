@@ -27,9 +27,9 @@
 <DemoLockedPanel>
     <div class={[settingRowClass, settingRowInlineClass]}>
         <div class="flex items-center gap-1.25">
-            <label for="enable-web-search" class={settingLabelClass}
-                >Web Search</label
-            >
+            <label for="enable-web-search" class={settingLabelClass}>
+                Web Search
+            </label>
             <InfoTip label="About web search" text={WEB_SEARCH_INFO} />
         </div>
         <ToggleSwitch
@@ -43,9 +43,9 @@
     </div>
     <div class={[settingRowClass, settingRowInlineClass]}>
         <div class="flex items-center gap-1.25">
-            <label for="enable-web-fetch" class={settingLabelClass}
-                >Web Fetch</label
-            >
+            <label for="enable-web-fetch" class={settingLabelClass}>
+                Web Fetch
+            </label>
             <InfoTip label="About web fetch" text={WEB_FETCH_INFO} />
         </div>
         <ToggleSwitch
@@ -59,9 +59,9 @@
     </div>
     <div class={[settingRowClass, settingRowInlineClass]}>
         <div class="flex items-center gap-1.25">
-            <label for="enable-code-execution" class={settingLabelClass}
-                >Code Execution</label
-            >
+            <label for="enable-code-execution" class={settingLabelClass}>
+                Code Execution
+            </label>
             <InfoTip label="About code execution" text={CODE_EXECUTION_INFO} />
         </div>
         <ToggleSwitch
@@ -74,9 +74,9 @@
         />
     </div>
     <div class={[settingRowClass, settingRowInlineClass]}>
-        <label for="enable-file-uploads" class={settingLabelClass}
-            >File Uploads</label
-        >
+        <label for="enable-file-uploads" class={settingLabelClass}>
+            File Uploads
+        </label>
         <ToggleSwitch
             id="enable-file-uploads"
             checked={settingsStore.enableFileUploads}
@@ -93,9 +93,9 @@
         ]}
     >
         <div class="flex items-center gap-1.25">
-            <label for="enable-provider-file-storage" class={settingLabelClass}
-                >Provider File Storage</label
-            >
+            <label for="enable-provider-file-storage" class={settingLabelClass}>
+                Provider File Storage
+            </label>
             <InfoTip
                 label="About provider file storage"
                 text={PROVIDER_FILE_STORAGE_INFO}

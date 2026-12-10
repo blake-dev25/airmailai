@@ -11,24 +11,24 @@
     },
     "dependencies": {
         "@airmailai/shared": "workspace:*",
-        "@lucide/svelte": "^1.74.0",
+        "@lucide/svelte": "^1.89.0",
         "@tailwindcss/typography": "^0.5.20",
-        "dompurify": "^3.4.18",
-        "marked": "^18.2.1",
+        "dompurify": "^3.5.1",
+        "marked": "^18.4.1",
         "marked-footnote": "^1.4.0",
-        "shiki": "^4.6.0",
-        "svelte": "^5.57.3",
-        "virtua": "^0.54.2"
+        "shiki": "^4.6.1",
+        "svelte": "^5.60.2",
+        "virtua": "^0.56.0"
     },
     "devDependencies": {
-        "@sveltejs/vite-plugin-svelte": "^7.3.1",
+        "@sveltejs/vite-plugin-svelte": "^7.3.3",
         "@tailwindcss/vite": "^4.3.5",
         "@tsconfig/svelte": "^5.0.9",
-        "@types/chrome": "^0.3.7",
-        "@types/node": "^26.6.6",
-        "svelte-check": "^4.7.8",
+        "@types/chrome": "^0.3.10",
+        "@types/node": "^26.6.12",
+        "svelte-check": "^4.7.9",
         "tailwindcss": "^4.3.5",
         "typescript": "~6.0.3",
-        "vite": "^8.3.8"
+        "vite": "^8.4.2"
     }
 }

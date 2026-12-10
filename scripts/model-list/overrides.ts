@@ -9,7 +9,7 @@ export const RETIRED_MODEL_IDS: Record<
     FirstPartyProviderId,
     readonly string[]
 > = {
-    anthropic: [],
+    anthropic: ['claude-sonnet-4-5-20250929', 'claude-haiku-4-5-20251001'],
     openai: [
         'gpt-3.5-turbo',
         'gpt-3.5-turbo-16k',
@@ -116,7 +116,6 @@ const ANTHROPIC_TOOLS_LEGACY: ModelTools = {
 // unpinned models default to ANTHROPIC_TOOLS_LATEST).
 export const ANTHROPIC_OVERRIDES: Record<string, ModelOverride> = {
     'claude-opus-4-5-20251101': { tools: ANTHROPIC_TOOLS_4_5 },
-    'claude-sonnet-4-5-20250929': { tools: ANTHROPIC_TOOLS_4_5 },
     'claude-haiku-4-5-20251001': {
         idAlias: 'claude-haiku-4-5',
         tools: ANTHROPIC_TOOLS_LEGACY,

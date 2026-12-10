@@ -16,8 +16,9 @@
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center gap-0.5 p-0 bg-transparent border-0 font-sans text-sm text-accent-fg no-underline cursor-pointer hover:underline"
-            >AirmailAI extension<Icon name="external-link" /></a
         >
+            AirmailAI extension<Icon name="external-link" />
+        </a>
     </p>
 {/if}
 <div class={['flex flex-col gap-5', demo && 'opacity-40']} inert={demo}>

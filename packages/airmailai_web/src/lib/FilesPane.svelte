@@ -438,7 +438,8 @@
         <Icon name="info" />
         <span
             class="info-tooltip hidden absolute top-[calc(100%+6px)] left-1/2 -translate-x-1/2 w-64 px-2.5 py-2 bg-surface-raised border border-border rounded-[7px] text-xs leading-normal text-fg font-normal text-left shadow-[0_4px_16px_oklch(0%_0_0/15%)] pointer-events-none z-10"
-            >{text}</span
         >
+            {text}
+        </span>
     </span>
 {/snippet}

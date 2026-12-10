@@ -111,8 +111,9 @@
             </span>
             <span
                 class="text-[34px] font-semibold tracking-[-0.02em] font-serif"
-                >AirmailAI</span
             >
+                AirmailAI
+            </span>
         </div>
     {/if}
 
@@ -351,8 +352,10 @@
                                                 chat.id ===
                                                     chatStore.activeChatId &&
                                                     'text-accent-fg',
-                                            ]}>{chat.title}</span
+                                            ]}
                                         >
+                                            {chat.title}
+                                        </span>
                                     </button>
                                 {/if}
                                 {#if chatStore.isChatBusy(chat.id) && chat.id !== chatStore.activeChatId}
@@ -365,8 +368,10 @@
                                 {:else if chatStore.chatStreamError(chat.id)}
                                     <span
                                         class="shrink-0 flex items-center justify-center w-5 h-5 mr-0.5 text-xs font-bold text-accent-fg"
-                                        aria-label="Error">!</span
+                                        aria-label="Error"
                                     >
+                                        !
+                                    </span>
                                 {/if}
                                 <button
                                     type="button"

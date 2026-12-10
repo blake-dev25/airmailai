@@ -13,9 +13,9 @@
                 class="flex items-center gap-2 text-xs text-accent-fg"
                 role="alert"
             >
-                <span class="min-w-0 flex-1 wrap-break-word"
-                    >{error.message}</span
-                >
+                <span class="min-w-0 flex-1 wrap-break-word">
+                    {error.message}
+                </span>
                 <button
                     type="button"
                     class="flex items-center justify-center w-4 h-4 bg-transparent border-0 p-0 text-accent-fg opacity-60 cursor-pointer shrink-0 transition-opacity duration-150 hover:opacity-100"
@@ -42,8 +42,9 @@
                     <Icon name="spinner" />
                     <span
                         class="overflow-hidden text-ellipsis whitespace-nowrap max-w-45"
-                        >{att.name}</span
                     >
+                        {att.name}
+                    </span>
                 </div>
             {/each}
             {#each uploads.pending.toReversed() as att (att.hash)}
@@ -53,8 +54,9 @@
                     <Icon name="file" />
                     <span
                         class="overflow-hidden text-ellipsis whitespace-nowrap max-w-45"
-                        >{att.name}</span
                     >
+                        {att.name}
+                    </span>
                     <button
                         type="button"
                         class="flex items-center justify-center w-4 h-4 bg-transparent border-0 p-0 text-fg opacity-50 cursor-pointer shrink-0 transition-opacity duration-150 hover:opacity-100"

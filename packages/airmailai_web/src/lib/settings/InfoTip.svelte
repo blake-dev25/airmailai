@@ -17,6 +17,8 @@
         class={[
             'info-tooltip hidden absolute left-0 w-72 px-2.5 py-2 bg-surface-raised border border-border rounded-[7px] text-xs leading-normal text-fg font-normal shadow-[0_4px_16px_oklch(0%_0_0/15%)] pointer-events-none z-10',
             above ? 'bottom-[calc(100%+6px)]' : 'top-[calc(100%+6px)]',
-        ]}>{text}</span
+        ]}
     >
+        {text}
+    </span>
 </span>

@@ -17,7 +17,6 @@ export const MODEL_TIERS: Record<string, ModelTierAssignment> = {
     'claude-opus-4-8': 'legacy',
     'claude-opus-5': 'legacy',
     'claude-opus-5-5': 'latest',
-    'claude-sonnet-4-5-20250929': 'legacy',
     'claude-sonnet-4-6': 'legacy',
     'claude-sonnet-5': 'legacy',
     'claude-sonnet-5-5': ['latest', 'test'],
@@ -72,6 +71,7 @@ export const MODEL_TIERS: Record<string, ModelTierAssignment> = {
     'gemini-4-argon': 'latest',
     'gemini-4-carbon': 'latest',
     'gemini-4-hydrogen': ['latest', 'test'],
+    'gemini-4-neon': 'latest',
     'gemini-nano-banana-2.1': 'latest',
     'gemini-robotics-er-2-preview': 'legacy',
 };
